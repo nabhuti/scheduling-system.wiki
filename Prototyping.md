@@ -1,0 +1,4 @@
+**Draw the application &Creating database** \
+It is the phase that follows just after an analysis of the the problem statement and the environment is done. The process may involve prototyping the technology that has been identified and deemed suitable for the train business for the our client(Shosholoza railways).
+
+Prototyping is also a short term phase in our process of delivering our services to our client. Here at M-E-Business Solutions our prototyping phase involves drawing the application. We believe that putting the project in drawing helps us to envisage a plan of what we need to achieve. In the train schedule application project, during the prototyping phase we will draw the Shosholoza railways scheduling system application.
